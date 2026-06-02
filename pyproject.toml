@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dnd_barbarian_optimizer"
+version = "0.1.0"
+description = "D&D 5e Barbarian Subclass Combat Optimizer"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "seaborn",
+    "matplotlib",
+    "scipy",
+    "requests",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "flake8",
+]
+
+[tool.flake8]
+max-line-length = 88
+exclude = [".git", "__pycache__"]
